@@ -1,0 +1,17 @@
+.{
+    .name = .zig_raylib_template,
+    .version = "0.0.1",
+    .dependencies = .{
+        .raylib = .{
+            .url = "git+https://github.com/raysan5/raylib#efda35b309e012dda56288072d4de57448f85fd0",
+            .hash = "raylib-5.6.0-dev-whq8uNYzDQWGf5ZC5xtTLHOP-a1J78VWHkNiU_B4_Y4H",
+        },
+        .emsdk = .{
+            .url = "git+https://github.com/emscripten-core/emsdk?ref=4.0.9#3bcf1dcd01f040f370e10fe673a092d9ed79ebb5",
+            .hash = "N-V-__8AAJl1DwBezhYo_VE6f53mPVm00R-Fk28NPW7P14EQ",
+        },
+    },
+    .minimum_zig_version = "0.15.1",
+    .paths = .{""},
+    .fingerprint = 0xdbcc47b139d492d9,
+}
