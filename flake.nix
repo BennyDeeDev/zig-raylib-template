@@ -25,12 +25,10 @@
         let
           zig = zig-overlay.packages.${system}."0.15.2";
           zls = zls-overlay.packages.${system}.zls;
-          waylandDeps = with pkgs; [
+          linuxDeps = with pkgs; [
             wayland
             libxkbcommon
             egl-wayland
-          ];
-          x11Deps = with pkgs; [
             libGL
             libx11
             libxcursor
@@ -54,7 +52,7 @@
             ++ pkgs.lib.optionals pkgs.stdenv.isLinux [
               pkgs.wayland-scanner
             ];
-            buildInputs = pkgs.lib.optionals pkgs.stdenv.isLinux (waylandDeps ++ x11Deps);
+            buildInputs = pkgs.lib.optionals pkgs.stdenv.isLinux linuxDeps;
           };
         };
     };
